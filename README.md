@@ -21,5 +21,6 @@ O principal objetivo deste projeto é praticar habilidades de desenvolvimento fr
 
 ## 🖇️ Links
 
-Repositório: 
-Deploy do Projeto: 
+Repositório: https://github.com/luancarlos13/Chihiro
+
+Deploy do Projeto: https://luancarlos13.github.io/Chihiro/
